@@ -8,7 +8,7 @@ The `config.json` file controls which data source your GitHub Pages will use:
 
 ```json
 {
-  "mode": "primary",  // or "fallback"
+  "mode": "fallback",  // "fallback" - "primary"
   "primary": {
     "url": "http://85.9.202.121",
     "requiresToken": true
