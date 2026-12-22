@@ -14,6 +14,6 @@ The `config.json` file controls which data source your GitHub Pages will use:
     "requiresToken": true
   },
   "fallback": {
-    "url": "https://raw.githubusercontent.com/silverliningresearch/aptdata/main",
+    "url": "https://raw.githubusercontent.com/silverliningresearch/aptdata/",
     "requiresToken": false
   }
