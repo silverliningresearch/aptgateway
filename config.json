@@ -5,7 +5,7 @@
     "requiresToken": true
   },
   "fallback": {
-    "url": "https://raw.githubusercontent.com/silverliningresearch/aptdata/main",
-    "requiresToken": false
+    "url": "https://85.9.202.121.nip.io",
+    "requiresToken": true
   }
 }
